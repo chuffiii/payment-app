@@ -29,7 +29,6 @@ export const Signin = () => {
                 })
                 localStorage.setItem("token", response.data.token)
                 localStorage.setItem("firstName", response.data.firstName);
-                alert('login successfull');
                 navigate("/dashboard")
               }
             catch(err){

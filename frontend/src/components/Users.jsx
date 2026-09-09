@@ -48,17 +48,17 @@ function User({ user }) {
                     {user.firstName[0].toUpperCase()}
                 </div>
             </div>
-            <div className="flex flex-col justify-center h-ful">
+            <div className="flex flex-col justify-center h-full">
                 <div>
                     {user.firstName} {user.lastName}
                 </div>
             </div>
         </div>
 
-        <div className="flex flex-col justify-center h-ful">
+        <div className="flex flex-col justify-center h-full">
             <Button onClick={(e) => {
                 navigate("/send?id=" + user._id + "&name=" + user.firstName);
-            }} label={"Send Money"} />
+            }} label={"Send Money"}/>
         </div>
     </div>
 }

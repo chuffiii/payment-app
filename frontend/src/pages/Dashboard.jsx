@@ -16,7 +16,7 @@ export const Dashboard = () => {
                 }
             });
 
-            setBalance(res.data.balance);
+            setBalance(res.data.balance.toFixed(1));
     };
         fetchBalance();
     },[])

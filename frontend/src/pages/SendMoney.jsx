@@ -20,7 +20,7 @@ export const SendMoney = () => {
             </div>
             <div className="p-6">
                 <div className="flex items-center space-x-4">
-                    <div className="w-12 h-12 rounded-full bg-green-500 flex items-center justify-center">
+                    <div className="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center">
                         <span className="text-2xl text-white">{name[0].toUpperCase()}</span>
                     </div>
                     <h3 className="text-2xl font-semibold">{name}</h3>
@@ -54,13 +54,14 @@ export const SendMoney = () => {
                                     });
 
                                 alert("Money sent successfully!");
+                                navigate("/dashboard")
                             } catch (err) {
                                 alert(
                                     err.response?.data?.message || "Transfer failed"
                                 );
                             }
                         }}
-                        className="justify-center rounded-md text-sm font-medium ring-offset-background transition-colors h-10 px-4 py-2 w-full bg-green-500 text-white"
+                        className="justify-center rounded-md text-sm font-medium ring-offset-background transition-colors h-10 px-4 py-2 w-full bg-gray-800 text-white"
                     >
                         Initiate Transfer
                     </button>
